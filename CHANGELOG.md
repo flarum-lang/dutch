@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.4 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.3...2.0.4](https://github.com/flarum-lang/dutch/compare/2.0.3...2.0.4).
+
+
 2.0.3 (2026-12-02)
 ------------------
 
