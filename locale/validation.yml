@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute veld moet Ja of Nee zijn.'
   distinct: ':attribute heeft een dubbele waarde.'
   exists: ':attribute is ongeldig.'
+  file_too_large: ':attribute is te groot.'
+  file_upload_failed: ':attribute kon niet worden geüpload.'
   filled: ':attribute is vereist.'
   in: ':attribute is ongeldig.'
   not_in: ':attribute is ongeldig.'
