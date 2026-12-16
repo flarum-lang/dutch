@@ -5,12 +5,18 @@ CHANGELOG
 2.0.5 (XXXX-XX-XX)
 ------------------
 
+**General changes**:
+
+* Updated Flarum core translations (26 added).
+
+
 **Added support for new extensions**:
 
 * [`flarum/realtime`](https://github.com/flarum/realtime) (100% complete)
 * [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) (100% complete)
 * [`fof/impersonate`](https://github.com/FriendsOfFlarum/impersonate) (86% complete)
 * [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) (100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (100% complete)
 
 
 **Updated translations for extensions**:
