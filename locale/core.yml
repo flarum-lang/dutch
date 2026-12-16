@@ -492,6 +492,7 @@ core:
       close_tooltip: Sluiten
       exit_full_screen_tooltip: 'Sluit volledig scherm'
       full_screen_tooltip: 'Volledig scherm'
+      keep_writing_button: 'Blijf schrijven'
       minimize_tooltip: Minimaliseren
       preview_tooltip: Voorvertoning
     composer_discussion:
@@ -551,11 +552,13 @@ core:
       session_dropdown_accessible_label: 'Toggle sessie opties menu'
       settings_button: '=> core.ref.settings'
       sign_up_link: '=> core.ref.sign_up'
+      theme_switcher_accessible_label: 'Verander thema'
     index:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'Kan Discussie Niet Starten'
       mark_all_as_read_confirmation: 'Weet je zeker dat je alle discussies als gelezen wilt markeren?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
+      mark_filtered_as_read_button: 'Markeer als gelezen'
       meta_title_text: '=> core.ref.all_discussions'
       refresh_tooltip: '=> core.ref.refresh'
       skip_to_main_content: 'Naar hoofdinhoud gaan'
@@ -578,6 +581,7 @@ core:
       title: '=> core.ref.log_in'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
+      delete_all_button: 'Alles verwijderen'
       delete_all_confirm: 'Weet u zeker dat u alle meldingen wilt verwijderen? Deze actie is niet ongedaan te maken'
       delete_all_tooltip: 'Alle meldingen verwijderen'
       discussion_renamed_text: '{username} heeft de titel veranderd'
@@ -726,8 +730,15 @@ core:
   lib:
     alert:
       dismiss_a11y_label: 'Melding negeren'
+    assets_updated:
+      message: 'Een nieuwere versie van deze pagina is beschikbaar.'
+      reload_button: Vernieuwen
     badge:
       hidden_tooltip: Verborgen
+    confirm_modal:
+      cancel_button: Annuleren
+      confirm_button: Bevestigen
+    connection_restored_message: 'Je connectie is hersteld.'
     data_segment:
       label: '{label}:'
     datetime_formats:
@@ -761,7 +772,9 @@ core:
       generic_cross_origin_message: 'Oeps! Er is iets misgegaan tijdens een cross-origin verzoek. Laad de pagina opnieuw en probeer het opnieuw.'
       generic_message: 'Oeps! Er is iets misgegaan. Herlaad de pagina en probeer het opnieuw.'
       missing_dependencies_message: 'Kan {extension} pas inschakelen als de volgende afhankelijke extensies zijn ingeschakeld: {extensions}'
+      network_message: 'Er lijkt iets fout te zijn met je internetconnectie. Controleer je netwerk en probeer het opnieuw.'
       not_found_message: 'Het opgevraagde kon niet worden gevonden.'
+      offline_message: 'Je lijkt offline. Controleer je internetconnectie en probeer het opnieuw.'
       payload_too_large_message: 'De payload van het verzoek was te groot.'
       permission_denied_message: 'Je hebt geen permissie om dat te doen.'
       rate_limit_exceeded_message: 'Je gaat een beetje te snel. Probeer het over een paar seconden nog eens.'
@@ -793,6 +806,12 @@ core:
         group:
           hint: 'enkelvoudige of meervoudige groepsnamen'
           key: groep
+    group_selector:
+      placeholder: 'Selecteer een groep'
+    icon_image_input:
+      remove_button: Verwijder
+      replace_button: 'Afbeelding vervangen'
+      upload_button: 'Upload afbeelding'
     input:
       clear_button: 'Invoer wissen'
     loading_indicator:
@@ -949,7 +968,15 @@ core:
       method_not_allowed: 'Deze pagina ondersteunt die aanvraagmethode niet.'
       not_authenticated: 'U hebt geen toestemming om deze pagina te openen. Probeer het opnieuw na het inloggen.'
       not_found: 'De door u opgevraagde pagina kon niet worden gevonden.'
+      not_found_actions_label: 'Waar naartoe te gaan'
+      not_found_description: 'Deze pagina konden we niet vinden. Misschien is deze verplaatst, of moet je ingelogd zijn om deze te bekijken. Hier zijn enkele opties om terug te keren.'
+      not_found_discussions_link: 'Blader door alle discussies'
+      not_found_home_link: 'Terug naar de startpagina'
       not_found_return_link: 'Terug naar {forum}'
+      not_found_search_button: Zoeken
+      not_found_search_label: 'Zoek het forum'
+      not_found_search_placeholder: 'Zoek discussies'
+      not_found_title: 'Pagina niet gevonden'
       permission_denied: 'U hebt geen toestemming om deze pagina te openen.'
       unknown: 'Er is een fout opgetreden bij het laden van deze pagina.'
     index:
@@ -964,11 +991,15 @@ core:
       remember_me_label: '=> core.ref.remember_me_label'
       submit_button: '=> core.ref.log_in'
       title: '=> core.ref.log_in'
+      too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     log_out:
       log_out_button: '=> core.ref.log_out'
       log_out_confirmation: 'Ben je zeker dat u wilt uitloggen uit {forum}?'
       title: '=> core.ref.log_out'
+    offline:
+      text: '{forum} kan niet worden bereikt. Controleer je internetconnectie: de pagina zal geladen worden zodra de verbinding terug is.'
+      title: 'Geen connectie'
     reset_password:
       confirm_password_label: 'Bevestig nieuw wachtwoord'
       new_password_label: 'Nieuw wachtwoord'
