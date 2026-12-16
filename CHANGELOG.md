@@ -2,6 +2,36 @@ CHANGELOG
 =========
 
 
+2.0.5 (2026-12-16)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (26 added).
+
+
+**Added support for new extensions**:
+
+* [`flarum/realtime`](https://github.com/flarum/realtime) (100% complete)
+* [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) (100% complete)
+* [`fof/impersonate`](https://github.com/FriendsOfFlarum/impersonate) (86% complete)
+* [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) (100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 93% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (6 added, 100% complete)
+* [`flarum/subscriptions`](https://github.com/flarum/subscriptions) (4 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (17 added, 95% complete)
+* [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (26 added, 95% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (45 added, 95% complete)
+
+
+All changes: [2.0.4...2.0.5](https://github.com/flarum-lang/dutch/compare/2.0.4...2.0.5).
+
+
 2.0.4 (2026-12-12)
 ------------------
 
