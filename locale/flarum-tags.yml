@@ -5,13 +5,23 @@
 flarum-tags:
   admin:
     basics:
+      slug_driver_options:
+        default: Standaard
+        id_with_slug: 'ID met slug'
       tags_label: '=> flarum-tags.ref.tags'
     edit_tag:
       color_label: '=> core.ref.color'
+      default_sort_label: 'Standaard sortering'
+      default_sort_none: 'Gebruik de standaard van het forum'
+      default_sort_text: 'Zo worden de discussies van deze tag gesorteerd als iemand zelf geen sortering kiest.'
+      default_sort_unavailable: '{sort} (niet meer beschikbaar)'
       delete_tag_button: 'Verwijder categorie'
       delete_tag_confirmation: 'Weet je zeker dat je deze categorie wilt verwijderen? De bijbehorende discussies zullen NIET verwijderd worden.'
       description_label: Beschrijving
       hide_label: 'Verbergen voor alle discussies'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
+      icon_image_label: '=> core.ref.icon_image'
+      icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'
       icon_text: '=> core.ref.icon_text'
       name_label: '=> flarum-tags.ref.name'
@@ -27,8 +37,15 @@ flarum-tags:
       bypass_tag_counts_label: 'Categorievereisten omzeilen'
       restrict_by_tag_heading: 'Beperken per categorie'
       tag_discussions_label: 'Discussies categoriseren'
+    sections:
+      requirements:
+        description: 'Hoeveel tags elke nieuwe discussie nodig heeft. Wie de rechten heeft om de tagvereisten te omzeilen, mag met elk aantal posten.'
+        label: Tagvereisten
     settings:
       button_text: '=> flarum-tags.ref.choose_tags'
+    tabs:
+      settings: '=> flarum-tags.admin.tags.settings_heading'
+      tags: '=> flarum-tags.ref.tags'
     tag_settings:
       range_separator_text: ' tot '
       required_primary_heading: 'Vereist aantal primaire categorieën'
@@ -44,6 +61,8 @@ flarum-tags:
       primary_heading: 'Primaire categorieën'
       secondary_heading: 'Secundaire categorieën'
       settings_heading: Instellingen
+  api:
+    cannot_change_is_primary_message: 'Een tag wordt primair of secundair door de volgorde van de tags aan te passen.'
   forum:
     all_tags:
       meta_description_text: 'Alle categorieën'
@@ -53,6 +72,10 @@ flarum-tags:
       title: 'Categorieën kiezen voor je discussie'
     composer_discussion:
       choose_tags_link: '=> flarum-tags.ref.choose_tags'
+    deck:
+      column_label: Tag
+      tag_label: Tag
+      tag_placeholder: 'Zoek een tag'
     discussion_controls:
       edit_tags_button: 'Categorieën bijwerken'
     header:

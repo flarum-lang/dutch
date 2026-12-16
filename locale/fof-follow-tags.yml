@@ -10,10 +10,44 @@ flarum-gdpr:
         export_description: 'Exporteert details van het abonnementsniveau voor een tag, indien aanwezig.'
 fof-follow-tags:
   admin:
+    basics:
+      following_label: '=> flarum-subscriptions.forum.index.following_link'
     settings:
+      all_discussions_on_following_page_for_guests_label: 'Toon gasten alle discussies op de pagina Volgend'
       following_none_label: '=> fof-follow-tags.ref.filtering_options.none'
       following_page_default_label: 'Standaard filtering op "Volgen" pagina'
       following_tags_label: '=> fof-follow-tags.ref.filtering_options.tags'
+      prompt_button_on_following_page_label: 'Toon een knop "Kies tags om te volgen" op de pagina Volgend'
+      prompt_new_users_help: "Gebruikers die hun keuze nog niet hebben bevestigd, krijgen een venster te zien waarin ze tags kunnen volgen. Het venster komt bij elk bezoek terug tot ze op \"Verder naar het forum\" drukken.\n"
+      prompt_new_users_label: 'Nieuwe gebruikers vragen welke tags ze willen volgen'
+      prompt_tag_ids_label: 'Aan te bieden tags'
+      prompt_tag_strategy_label: 'Tags die in het venster worden aangeboden'
+      prompt_tag_strategy_options:
+        all: 'Alle tags'
+        list: 'Hieronder geselecteerde tags'
+        primary: 'Primaire tags van het eerste niveau'
+        primaryAndChildren: 'Alle primaire tags van elk niveau'
+        primaryAndSecondary: 'Primaire tags van het eerste niveau en secundaire tags'
+        secondary: 'Alleen secundaire tags'
+  email:
+    newDiscussionInTag:
+      html:
+        body: "{actor_display_name} heeft een discussie gestart in een tag die je volgt: [{discussion_title}]({discussion_url})\n"
+      plain:
+        body: "{actor_display_name} heeft een discussie gestart in een tag die je volgt: {discussion_title}\n\nOm de nieuwe discussie te bekijken, ga je naar de volgende link:\n{discussion_url}\n\n---\n\n{content}\n"
+      subject: '[Tag | Nieuwe discussie] {title}'
+    newDiscussionTag:
+      html:
+        body: "{actor_display_name} heeft de tag van een discussie van {author_display_name} gewijzigd naar een tag die je volgt: [{discussion_title}]({discussion_url})\n"
+      plain:
+        body: "{actor_display_name} heeft de tag van een discussie van {author_display_name} gewijzigd naar een tag die je volgt: {discussion_title}\n\nOm de discussie te bekijken, ga je naar de volgende link:\n{discussion_url}\n\n---\n\n{content}\n"
+      subject: '[Tag | Tag gewijzigd] {title}'
+    newPostInTag:
+      html:
+        body: "{actor_display_name} heeft gereageerd in een discussie in een tag die je volgt: [{discussion_title}]({post_url})\n"
+      plain:
+        body: "{actor_display_name} heeft gereageerd in een discussie in een tag die je volgt: {discussion_title}\n\nOm de nieuwe activiteit te bekijken, ga je naar de volgende link:\n{post_url}\n\n---\n\n{content}\n"
+      subject: '[Tag | Nieuw bericht] {title}'
   forum:
     badge:
       following_tag_tooltip: Volgend
@@ -30,6 +64,11 @@ fof-follow-tags:
       new_discussion_tag_text: '{username} heeft de tag veranderd'
       new_discussion_text: '{username} start'
       new_post_text: '{username} post'
+    prompt:
+      choose_button: 'Kies tags om te volgen'
+      continue_button: 'Verder naar het forum'
+      later_button: 'Herinner me later'
+      modal_title: 'Kies tags om te volgen'
     settings:
       notify_new_discussion_label: 'Iemand start een discussie in een tag die ik volg'
       notify_new_discussion_tag_label: 'Iemand tagt een discussie opnieuw naar een tag die ik volg'

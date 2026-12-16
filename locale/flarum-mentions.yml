@@ -2,10 +2,21 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-mentions/nl/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        groupMentioned: 'Vermeldingen van je groepen'
+        postMentioned: 'Reacties op je berichten'
+        userMentioned: 'Vermeldingen van jou'
 flarum-mentions:
   admin:
     permissions:
       mention_groups_label: 'Vermeld groepen'
+    sections:
+      format:
+        description: 'Welke schrijfwijze gebruikers kunnen typen om een ander te vermelden.'
+        label: Vermeldingsformaat
     settings:
       allow_username_format_label: 'Vermeldingsindeling voor gebruikersnaam toestaan (@gebruikersnaam)'
       allow_username_format_text: "Het huidige formaat voor gebruikersvermeldingen is @\"Weergavenaam\"#ID.\nMet deze instelling kunt u de oude indeling @Gebruikersnaam gebruiken, maar deze wordt bij het opslaan nog steeds geconverteerd naar de nieuwe indeling.\n"
@@ -44,6 +55,7 @@ flarum-mentions:
       user_mentioned_text: '{username} heeft je genoemd'
     post:
       mentioned_by_more_text: 'Nog {count} reacties.'
+      mentioned_by_self_only_text: '{users} heeft hierop gereageerd.'
       mentioned_by_self_text: '{count, plural, one {{users} hebt hierop gereageerd} other {{users} hebben hierop gereageerd}}.'
       mentioned_by_text: '{count, plural, one {{users} heeft hierop gereageerd} other {{users} hebben hierop gereageerd}}.'
       others_text: '=> core.ref.some_others'

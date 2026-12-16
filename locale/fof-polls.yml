@@ -18,6 +18,11 @@ fof-polls:
       view_results_without_voting: 'Bekijk resultaten zonder te stemmen'
       vote: 'Stemmen op peilingen'
     settings:
+      discussion_polls:
+        heading: 'Peilingen in discussies'
+        help: 'Deze instellingen gelden voor peilingen die aan berichten in discussies hangen.'
+      enable_discussion_polls: 'Peilingen in discussies inschakelen'
+      enable_discussion_polls_help: 'Als dit aan staat, kunnen gebruikers peilingen maken in berichten. Zet dit uit als je alleen globale peilingen wilt gebruiken.'
       enable_global_polls: 'Globale peilingen inschakelen'
       enable_global_polls_help: 'Globale peilingen zijn niet gebonden aan een specifieke post en kan worden bezocht op een specifieke peilingspagina.'
       enabled_poll_groups: 'Ingeschakelde peiling-groepen'
@@ -30,6 +35,12 @@ fof-polls:
         help: 'Deze instellingen bepalen de globale peiling functionaliteit.'
       image:
         heading: 'Afbeelding instellingen'
+        help: 'Stel de limieten en afmetingen voor afbeeldingen in. Afbeeldingen worden automatisch naar WebP omgezet en er worden responsieve varianten gemaakt.'
+      image_dimensions_help: 'De basisafmetingen van opgeslagen afbeeldingen. HiDPI-varianten (@2x, @3x) worden automatisch gemaakt als de bronafbeelding groot genoeg is.'
+      image_height: 'Hoogte na verkleinen (px)'
+      image_width: 'Breedte na verkleinen (px)'
+      max_image_upload_size: 'Maximale uploadgrootte van afbeeldingen (KB)'
+      max_image_upload_size_help: 'De maximale bestandsgrootte voor afbeeldingen in kilobytes. Afbeeldingen worden na het uploaden automatisch naar WebP omgezet en verkleind, dus de uiteindelijke grootte is meestal veel kleiner. Standaard is 10240 KB (10 MB).'
       max_options: 'Maximale hoeveelheid opties per peiling'
       options_color_blend: 'Tekst kleur mengen in peiling-opties'
       options_color_blend_help: 'Gebruik deze functie om kleurmenging te gebruiken om de peiling-opties leesbaarder te maken. Schakel deze functie uit als deze problemen veroorzaakt met de weergave van je forum, waardoor de leesbaarheid afneemt.'
@@ -38,10 +49,20 @@ fof-polls:
     compose:
       add_title: 'Peiling toevoegen'
       continue_editing: 'Doorgaan met bewerken'
+      draft_saved: 'Concept opgeslagen'
       edit_title: 'Bewerk peiling'
       polls_manager: Peilingbeheer
       polls_preview: 'Peiling bekijken'
+      publish: Publiceren
+      save_as_draft: 'Opslaan als concept'
+      schedule: Plannen
+      schedule_datetime_label: 'Publiceren op'
+      schedule_publication: 'Publicatie plannen'
+      schedule_publication_edit: 'Geplande publicatie bewerken'
+      schedule_submit: Plannen
+      submit: Versturen
       success: 'De peiling is succesvol opgeslagen.'
+      update_draft: 'Concept bijwerken'
     composer_discussion:
       add_poll: '=> fof-polls.forum.moderation.add'
       edit_poll: '=> fof-polls.forum.moderation.edit'
@@ -53,9 +74,11 @@ fof-polls:
       add_title: 'Peiling toevoegen'
       allow_change_vote_label: 'Gebruikers toestaan hun stem te wijzigen'
       allow_multiple_votes_label: 'Sta toe om op meerdere opties te stemmen'
+      date_clear: 'Einddatum wissen'
       date_placeholder: 'Einddatum peiling (optioneel)'
       delete: '=> core.ref.delete'
       edit_title: 'Bewerk peiling'
+      empty_answers: '{count, plural, one {# antwoord is leeg, vul het in of verwijder het.} other {# antwoorden zijn leeg, vul ze in of verwijder ze.}}'
       error: '=> core.lib.error.generic_message'
       hide_votes_label: 'Verberg resultaten totdat de peiling is beëindigt'
       hide_votes_label_help: 'De gebruiker die de peiling heeft gestart zal altijd de stemmen kunnen inzien.'
@@ -73,16 +96,19 @@ fof-polls:
         alt_label: 'Afbeelding alternatieve tekst'
         help: 'Upload een afbeelding om bij de peiling weer te geven (optioneel).'
         label: 'Peiling afbeelding'
+        url_deprecated: 'Deze peiling gebruikt een externe afbeeldings-URL. Externe URL''s worden binnenkort niet meer ondersteund. Upload de afbeelding opnieuw met de uploadknop.'
       poll_option_image:
         help: 'Upload een afbeelding om bij de peiling antwoord weer te geven (optioneel).'
         label: 'Afbeelding peiling antwoord'
       public_poll_label: 'Mensen laten zien wie er gestemd heeft'
       question_placeholder: Vraag
+      settings_label: Stemmen
       submit: Versturen
       subtitle_placeholder: 'Subtitel/beschrijving (optioneel)'
       tooltip:
         options:
           add-button: 'Antwoord toevoegen'
+          remove-button: 'Antwoord verwijderen'
     moderation:
       add: 'Peiling toevoegen'
       delete: 'Peiling verwijderen'
@@ -96,15 +122,29 @@ fof-polls:
     poll:
       cannot_change_vote: 'Je kunt je stem niet wijzigen nadat je hebt gestemd.'
       cannot_start_poll_button: 'Kan geen peiling starten'
+      draft_label: Concept
+      scheduled_error_tooltip: 'Deze geplande publicatie is mislukt. Open de peiling om te zien waarom.'
+      scheduled_label: 'Gepland voor {date}'
       start_poll_button: 'Start globale peiling'
       submit_button: Stem
       total_votes: '{count, plural, one {# stem gegeven} other {# stemmen gegeven stemmen}}'
     poll_controls:
+      cancel_schedule_label: 'Geplande publicatie annuleren'
+      cancel_schedule_success: 'Geplande publicatie geannuleerd.'
       delete_confirmation: 'Weet je zeker dat je deze peiling wilt verwijderen?'
       delete_error_message: 'Er ging iets mis tijdens het verwijderen van de peiling.'
       delete_label: '=> core.ref.delete'
       delete_success_message: 'Peiling succesvol verwijderd.'
       edit_label: '=> core.ref.edit'
+      edit_schedule_publish_label: 'Geplande publicatie bewerken'
+      publish_label: 'Nu publiceren'
+      publish_success: 'Peiling gepubliceerd.'
+      schedule_publish_label: 'Publicatie plannen'
+      toggle_dropdown_accessible_label: 'Menu met peilingopties in- of uitklappen'
+      unpublish_confirmation: 'Deze peiling terugzetten naar concept? Hij verdwijnt dan uit de etalage.'
+      unpublish_error_has_votes: 'Terugzetten kan niet, er zijn al stemmen uitgebracht. Verwijder de peiling in plaats daarvan.'
+      unpublish_label: 'Terugzetten naar concept'
+      unpublish_success: 'Peiling teruggezet naar concept.'
       view_label: '=> core.ref.view'
     poll_ended: 'Deze peiling is beëindigd.'
     poll_form:
@@ -115,7 +155,10 @@ fof-polls:
         add_title: 'Voeg een Peiling Toe'
         delete: Verwijderen
         edit_title: 'Peiling Bewerken'
+        error: 'Het opslaan van de peilinggroep is mislukt, neem contact op met een beheerder.'
         groups_manager: 'Peiling-groepen Beheerder'
+        name_label: Naam
+        name_required: 'Een peilinggroep heeft een naam nodig.'
         save_changes: 'Wijzigingen Opslaan'
         success: 'Peiling-groep succesvol opgeslagen.'
         view_group: 'Bekijk Peiling-groep'
@@ -147,6 +190,10 @@ fof-polls:
         oldest: Oudste
         sort_dropdown:
           default: '=> fof-polls.forum.polls_list.sort_dropdown.newest'
+      status_filter:
+        all: Alle
+        draft: Concepten
+        published: Gepubliceerd
     polls_page:
       title: Peilingen
     public_poll: 'Stemmers bekijken'
