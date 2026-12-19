@@ -35,7 +35,7 @@
 			"title": "Dutch",
 			"category": "language",
 			"icon": {
-				"image": "dutch_core.svg",
+				"image": "icon.svg",
 				"backgroundSize": "cover",
 				"backgroundPosition": "center"
 			}
