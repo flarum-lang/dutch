@@ -7,7 +7,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (85% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (83% complete)
 
 
 All changes: [2.0.5...2.0.6](https://github.com/flarum-lang/dutch/compare/2.0.5...2.0.6).
