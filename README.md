@@ -1,36 +1,97 @@
-# 🇳🇱 Dutch Language Pack for [Flarum](http://flarum.org/)
+# Dutch language pack for [Flarum](https://flarum.org/)
 
-![Latest update](https://img.shields.io/github/last-commit/flarum-lang/dutch) ![License](https://img.shields.io/badge/License-MIT-brightgreen) ![Translated](https://weblate.rob006.net/widgets/flarum2/nl/svg-badge.svg) ![Contributors](https://img.shields.io/github/contributors/flarum-lang/dutch)
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/dutch?color=success&label=stable)](https://packagist.org/packages/flarum-lang/dutch)
+[![License](https://img.shields.io/packagist/l/flarum-lang/dutch)](https://packagist.org/packages/flarum-lang/dutch)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/dutch)](https://packagist.org/packages/flarum-lang/dutch/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/dutch)](https://packagist.org/packages/flarum-lang/dutch/stats)
 
-Extension to localize the Flarum forum software and its official extensions into Dutch.
+Dutch translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`2.0.0`<!-- flarum-version-stop --> or newer.
+
+[Lees in het Nederlands](https://github.com/flarum-lang/dutch/blob/2.x/README-nl.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 2.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 1.x? [Go to the language pack for Flarum 1.x](https://github.com/flarum-lang/dutch/tree/main).
+
+<!-- flarum-lines-stop -->
+
+
+## Translating
+
+**[Translate to Dutch on Weblate](https://weblate.rob006.net/languages/nl/flarum2/)**
+
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/flarum2) (`flarum2` branch, `translations/nl/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
+
+
+## Maintainers
+
+<!-- maintainers-start -->
+
+This language pack is maintained by [@jaspervriends](https://github.com/jaspervriends), [@MichaelBelgium](https://github.com/MichaelBelgium). New versions are published after a maintainer approves them, or automatically after about a week if nobody responds.
+
+<!-- maintainers-stop -->
+
 
 ## Installation
 
-### Using Composer
+With [Composer](https://getcomposer.org/), in the directory of your forum:
 
-Flarum uses Composer to manage its dependencies and extensions. The Dutch language pack, available [on Packagist](https://packagist.org/packages/flarum-lang/dutch), is also manageable with Composer. Make sure that [Composer](https://getcomposer.org/) is installed on your machine, then run the following command in the location where Flarum is installed:
+<!-- install-command-start -->
 
-```
-composer require flarum-lang/dutch:*
-```
-
-### Manual Installation
-
-You can also manually ADD the Dutch language pack as Flarum's dependency. Open the *composer.json* file located at the root of your Flarum installation (not the language pack one!) with [a text editor](https://en.wikipedia.org/wiki/Comparison_of_text_editors), then add to the list of Flarum's dependencies (which are listed below the `"require"` property) the following line in a new line:
-
-```
-"flarum-lang/dutch": "*"
+```console
+composer require "flarum-lang/dutch:*"
 ```
 
-## Information
+<!-- install-command-stop -->
 
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/dutch` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
+
+
+## Updating
+
+```console
+composer update flarum-lang/dutch
+php flarum cache:clear
+```
+
+Extension Manager clears the cache by itself.
+
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/dutch:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/dutch/issues) or on the [forum](https://discuss.flarum.org/d/18962).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/nl/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/core/nl/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum2/nl/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/validation/nl/) |
 
-### Official Flarum extensions translation
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -58,7 +119,6 @@ You can also manually ADD the Dutch language pack as Flarum's dependency. Open t
 | [`flarum/tags`](https://github.com/flarum/tags) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/nl/flarum-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-tags/nl/) |
 
 <!-- flarum-extensions-list-stop -->
-
 
 ### Friends of Flarum extensions
 
@@ -93,7 +153,6 @@ You can also manually ADD the Dutch language pack as Flarum's dependency. Open t
 
 <!-- fof-extensions-list-stop -->
 
-
 ### Community extensions
 
 <!-- various-extensions-list-start -->
@@ -124,7 +183,6 @@ You can also manually ADD the Dutch language pack as Flarum's dependency. Open t
 
 <!-- various-extensions-list-stop -->
 
-
 ### Premium extensions
 
 <!-- premium-extensions-list-start -->
@@ -135,17 +193,9 @@ You can also manually ADD the Dutch language pack as Flarum's dependency. Open t
 
 <!-- premium-extensions-list-stop -->
 
-If the extension you need is not translated yet, [learn more](https://weblate.rob006.net/engage/flarum2/nl/?utm_source=widget) how to translate via our [Weblate instance](https://weblate.rob006.net/languages/nl/flarum2/).
 
+## Credits
 
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-### License
-
-Released under the MIT License. Please see the LICENSE file.
-
-## Contributing
-
-Thank you a lot to wish to contribute. It means a lot. Using and enjoying the localization is already a huge support. Best other ways to contribute are, among other things:
-
-- Open [issues](https://github.com/flarum-lang/dutch/issues) on GitHub. Because the localization will be better with your feedbacks.
-- Use [Weblate](https://weblate.rob006.net/languages/nl/flarum2/) to translate extensions to Dutch
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/nl.js).
